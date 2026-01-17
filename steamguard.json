@@ -1,0 +1,4 @@
+{
+    "shared_secret" : "EnterYourSharedSecretHere==",
+    "identity_secret" : "EnterYourIdentitySecretHere=="
+}
